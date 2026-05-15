@@ -78,6 +78,12 @@ Reset runtime files:
 make reset
 ```
 
+Remove generated runtime files and the compiled COBOL binary:
+
+```sh
+make clean
+```
+
 ## Project Layout
 
 ```text
