@@ -1,5 +1,3 @@
- 
-
 >>SOURCE FORMAT FREE
 >> whole-sale batch processing program in COBOL
 >> reads master files for customers, products, inventory, and pricing
